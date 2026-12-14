@@ -86,7 +86,7 @@
       "mcc": 0.9136,
       "cv_auc_mean": 0.9923,
       "cv_auc_std": 0.0021,
-      "time_s": 8.5
+      "time_s": 5.8
     },
     "Random Forest": {
       "accuracy": 0.9708,
@@ -99,7 +99,7 @@
       "mcc": 0.9417,
       "cv_auc_mean": 0.9972,
       "cv_auc_std": 0.0009,
-      "time_s": 9.7
+      "time_s": 8.2
     },
     "HistGradient Boosting": {
       "accuracy": 0.975,
@@ -112,7 +112,7 @@
       "mcc": 0.95,
       "cv_auc_mean": 0.9976,
       "cv_auc_std": 0.0007,
-      "time_s": 8.3
+      "time_s": 7.9
     },
     "Extra Trees": {
       "accuracy": 0.9683,
@@ -125,7 +125,7 @@
       "mcc": 0.9367,
       "cv_auc_mean": 0.9973,
       "cv_auc_std": 0.0008,
-      "time_s": 4.6
+      "time_s": 3.7
     },
     "MLP Neural Network": {
       "accuracy": 0.9721,
@@ -138,7 +138,7 @@
       "mcc": 0.9442,
       "cv_auc_mean": 0.9966,
       "cv_auc_std": 0.0003,
-      "time_s": 19.9
+      "time_s": 15.3
     },
     "XGBoost": {
       "accuracy": 0.9717,
@@ -151,7 +151,7 @@
       "mcc": 0.9433,
       "cv_auc_mean": 0.9976,
       "cv_auc_std": 0.0007,
-      "time_s": 3.8
+      "time_s": 3.5
     },
     "LightGBM": {
       "accuracy": 0.9733,
@@ -164,7 +164,7 @@
       "mcc": 0.9467,
       "cv_auc_mean": 0.9976,
       "cv_auc_std": 0.0007,
-      "time_s": 7.4
+      "time_s": 6.3
     },
     "Voting Ensemble": {
       "accuracy": 0.9708,
@@ -177,7 +177,7 @@
       "mcc": 0.9417,
       "cv_auc_mean": 0.9977,
       "cv_auc_std": 0.0007,
-      "time_s": 30.8
+      "time_s": 24.0
     }
   },
   "rf_feature_importance": {
